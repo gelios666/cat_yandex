@@ -27,7 +27,7 @@ def create_folder(token: str, folder_name: str) -> None:
 
 def upload_to_yandex(token: str, file_content: bytes, disk_file: str) -> bool:
     """
-    Загружает файл на Яндекс.Диск "по воздуху".
+    Загружает файл на Яндекс.Диск.
     """
     upload_url = "https://cloud-api.yandex.net/v1/disk/resources/upload"
     headers = {"Authorization": f"OAuth {token}"}
